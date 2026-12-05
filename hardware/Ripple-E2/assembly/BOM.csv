@@ -1,0 +1,44 @@
+﻿位号,标称值,数量,KiCad 封装,型号或选料要求
+C1,10 nF CT,1,Capacitor_SMD:C_0603_1608Metric,10 nF，X7R，16 V 或以上
+C2,100 nF,1,Capacitor_SMD:C_0603_1608Metric,100 nF，X7R，16 V 或以上
+C3,1 µF,1,Capacitor_SMD:C_0805_2012Metric,X7R，16 V 或以上
+C101,1 µF / 63 V,1,Capacitor_THT:C_Rect_L7.2mm_W5.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,WIMA MKS 2，63 V，1 µF，脚距 5 mm，本体 7.2 × 5.0 mm，可装入板上 5.5 mm 宽封装
+C102,100 µF,1,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,低 ESR 铝电解，≥ 10 V，D6.3 mm，脚距 2.5 mm，模拟 ESR 分别为 0.08 / 0.10 Ω
+C103,47 µF,1,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,低 ESR 铝电解，≥ 10 V，D6.3 mm，脚距 2.5 mm，模拟 ESR 分别为 0.08 / 0.10 Ω
+C104,100 nF,1,Capacitor_SMD:C_0603_1608Metric,100 nF，X7R，16 V 或以上
+C105,47 µF,1,Capacitor_SMD:C_1210_3225Metric,X7R，10 V 或以上，核对 2.45 V 偏置时的有效容量，仿真列入 23.5 µF 情形
+C106,2.2 µF film,1,Capacitor_THT:C_Rect_L7.2mm_W7.2mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,WIMA MKS 2，63 V，2.2 µF，脚距 5 mm，本体 7.2 × 7.2 mm
+C107,470 µF,1,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,铝电解，≥ 6.3 V，D8 mm，脚距 3.5 mm，低漏电，模拟 ESR 0.12 Ω
+C108,1 µF film,1,Capacitor_THT:C_Rect_L7.2mm_W5.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,WIMA MKS 2，63 V，1 µF，脚距 5 mm，本体 7.2 × 5.0 mm，可装入板上 5.5 mm 宽封装
+C109,47 µF,1,Capacitor_SMD:C_1210_3225Metric,X7R，10 V 或以上，核对 2.45 V 偏置时的有效容量，仿真列入 23.5 µF 情形
+C110,470 µF,1,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,铝电解，≥ 6.3 V，D8 mm，脚距 3.5 mm，低漏电，模拟 ESR 0.12 Ω
+C111,1 µF,1,Capacitor_SMD:C_0805_2012Metric,X7R，16 V 或以上
+C112,1 µF,1,Capacitor_SMD:C_0805_2012Metric,X7R，16 V 或以上
+C113,18 pF C0G,1,Capacitor_SMD:C_0603_1608Metric,18 pF，C0G/NP0，±5% 或更好，反馈补偿
+C114,18 pF C0G,1,Capacitor_SMD:C_0603_1608Metric,18 pF，C0G/NP0，±5% 或更好，反馈补偿
+D101,1N4148W,1,Diode_SMD:D_SOD-123,1N4148W，SOD-123，按 K 标识装配
+D102,1N4148W,1,Diode_SMD:D_SOD-123,1N4148W，SOD-123，按 K 标识装配
+J1,DUT 0–24 V,1,Connector_Coaxial:SMA_Molex_73251-1153_EdgeMount_Horizontal,Molex 73251-1153，50 Ω 标准 SMA 偏脚夹板母座，适用 1.6 mm 板厚，中心针焊顶层、四个接地脚分焊板两面
+J2,BNC OUT,1,Connector_Coaxial:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal,Amphenol RF B6252HB-NPP3G-50，侧出 BNC 母座，通孔
+J3,USB4125,1,Connector_USB:USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal,GCT USB4125-GF-A-0190，6 针、1.9 mm 外壳固定脚
+R1,5.1 kΩ,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R2,5.1 kΩ,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R3,100 kΩ,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R101,120 Ω,1,Resistor_SMD:R_1206_3216Metric,耐脉冲型 1206，1%，按实际料号核对单脉冲曲线
+R102,120 Ω,1,Resistor_SMD:R_1206_3216Metric,耐脉冲型 1206，1%，按实际料号核对单脉冲曲线
+R103,100 kΩ,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R104,1.80 kΩ,1,Resistor_SMD:R_0603_1608Metric,0.1% 薄膜电阻，≤ 25 ppm/°C
+R105,200 Ω,1,Resistor_SMD:R_0603_1608Metric,0.1% 薄膜电阻，≤ 25 ppm/°C
+R106,51 Ω,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R107,6.8 Ω,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R108,10 kΩ,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R109,10 kΩ,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R110,100 kΩ,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R111,100 kΩ,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R112,6.8 Ω,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R114,22 kΩ,1,Resistor_SMD:R_0603_1608Metric,1% 金属膜或厚膜电阻
+R115,1.80 kΩ,1,Resistor_SMD:R_0603_1608Metric,0.1% 薄膜电阻，≤ 25 ppm/°C
+R116,200 Ω,1,Resistor_SMD:R_0603_1608Metric,0.1% 薄膜电阻，≤ 25 ppm/°C
+SW1,1× / 100×,1,Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q,C&K OS102011MS2QN1，立式，先断后通。2 脚公共端
+U1,OPA1612AID,1,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments OPA1612AID，SOIC-8
+U2,TPS22918DBVR,1,Package_TO_SOT_SMD:SOT-23-6,Texas Instruments TPS22918DBVR，SOT-23-6

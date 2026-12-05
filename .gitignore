@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.kicad_prl
+*.kicad_sch.lck
+*.kicad_pcb.lck
+~*.lck
+*-backups/
+_autosave-*
+__pycache__/
+*.pyc
+.venv/
+hardware/Ripple-E2/simulation/OPA161x.LIB
+hardware/Ripple-E2/simulation/runs/

@@ -1,0 +1,31 @@
+Drill report for Ripple-E2.kicad_pcb
+Created on 2026-11-24T01:44:31
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.Cu                    in1
+    L3 :  In2.Cu                    in2
+    L4 :  B.Cu                      back
+
+
+Drill file 'Ripple-E2-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (111 holes))
+    T2  0.460mm  0.0181"  (2 holes))
+    T3  0.600mm  0.0236"  (4 holes)  (with 4 slots)
+    T4  0.800mm  0.0315"  (17 holes))
+    T5  0.890mm  0.0350"  (2 holes))
+    T6  1.500mm  0.0591"  (2 holes))
+    T7  2.010mm  0.0791"  (2 holes))
+
+    Total plated holes count 140
+
+
+Drill file 'Ripple-E2-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  3.200mm  0.1260"  (4 holes))
+
+    Total unplated holes count 4

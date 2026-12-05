@@ -1,0 +1,57 @@
+{
+  "design_revision": "Ripple E2 Cat",
+  "design_archive_date": "2026-11-24",
+  "assembly_reference_date": "2026-12-04",
+  "files": [
+    {
+      "file": "Ripple-E2-Cat-KiCad.zip",
+      "bytes": 358165,
+      "sha256": "33ea296815ec4a2ea5bd9c51a4cbff22a70ba8929fb8fb0a23a7ffe5f1b48bc9"
+    },
+    {
+      "file": "Ripple-E2-Cat-Gerber.zip",
+      "bytes": 154182,
+      "sha256": "d7d56984477c6497e41bb9676c467b2b55499691a0d6d14bcf97ef086c41aa1e"
+    },
+    {
+      "file": "C111-C112-焊盘定位.png",
+      "bytes": 40707,
+      "sha256": "966027de034c8b4643e5c9eb1bc3b4edf451020a439f530b403954da400b001e"
+    },
+    {
+      "file": "C113-C114-焊盘定位.png",
+      "bytes": 39348,
+      "sha256": "a93448eb3896d299680d7d82a1c9b569c4765db533d3ce0cbf009977607d27d6"
+    },
+    {
+      "file": "R1-R2-焊盘定位.png",
+      "bytes": 17047,
+      "sha256": "7318e4bf48142b3442547882f8b3935e6f3409546024b1f923ee7304479a88dc"
+    },
+    {
+      "file": "Ripple-E2-Cat-全板丝印与焊盘对照.pdf",
+      "bytes": 388383,
+      "sha256": "9099b282289c271b233133758bb9291397fceed7a4ba19e5bb181cad25dbeb48"
+    },
+    {
+      "file": "Ripple-E2-Cat-全板位号图.png",
+      "bytes": 461065,
+      "sha256": "6ef15fc8d85c86c40badfc4be6e8aca929c16c2973ddcfea03a6bb37da7743b3"
+    },
+    {
+      "file": "Ripple-E2-Cat-焊接位号对照.xlsx",
+      "bytes": 226060,
+      "sha256": "1b1c49adf2cbcd88df657634635a6df08cf293a1318684e874aa091685d81d8c"
+    },
+    {
+      "file": "SW1-100倍短接.png",
+      "bytes": 25722,
+      "sha256": "cd5146a82ed72cf04b1c51dffbfc7fbbdd4e7933c0b8059b701b79ad47a42bf0"
+    },
+    {
+      "file": "Ripple-E2-Cat-PCB.png",
+      "bytes": 494858,
+      "sha256": "4948401f8bfc8685e690501b6d0e20caff59cb770f5ddc5c7b871473878adf8b"
+    }
+  ]
+}

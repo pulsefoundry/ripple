@@ -1,0 +1,79 @@
+Ripple E2 post-layout estimate
+.include OPA161x.LIB
+.model d4148 D(Is=2.5n N=1.75 Cjo=4p)
+Vdut src 0 dc 12 ac 1
+Rsrc src jin 0.1
+Linput jin inp 3.663000n
+Cinput inp 0 0.666000p
+Vusb vbus 0 dc 5 ac 0
+Ron vbus feed 0.052
+Xl inp feed out 0 path
+.subckt path inp feed scope pick params: esra=0.080 esrb=0.10
+Rps1 feed d1 6.8
+Les1 d1 d1a 2n
+Res1 d1a d1b {esra}
+Cps1 d1b 0 100u
+Rcer1 d1 d1c .025
+Lcer1 d1c d1d .8n
+Ccer1 d1d 0 1u
+Rps2 d1 va 6.8
+Les2 va d2a 2n
+Res2 d2a d2b {esrb}
+Cps2 d2b 0 47u
+Rcer2 va vac .025
+Lcer2 vac vad .8n
+Cch1 vad 0 1u
+Cch2 va 0 100n
+R8 va div 10k
+R9 div 0 10k
+C5 div 0 47u
+R14 div mid 22k
+C9 mid 0 47u
+C1 inp capout 1u
+Lafter capout a 4.310625n
+Cafter a 0 0.783750p
+R1 a b 120
+R2 b sense 120
+R3 sense 0 100k
+D1 sense 0 d4148
+D2 0 sense d4148
+* Layout capacitances are appended below.
+C6 sense noninv 2.2u
+R10 mid noninv 100k
+X1 noninv fb va 0 amp OPA161x
+R4 amp fb 1.8k
+R5 fb cg 200
+R7es cg cg_es .12
+C7 cg_es 0 470u
+C113 amp fb 18p
+C114 amp2 fb2 18p
+X2 amp fb2 va 0 amp2 OPA161x
+R4b amp2 fb2 1.8k
+R5b fb2 cg2 200
+R7bes cg2 cg2_es .12
+C7b cg2_es 0 470u
+R6 amp2 isol 51
+C8 isol outac 1u
+R11 outac 0 100k
+Rsw outac scope 0.05
+Rscope scope 0 1meg
+Cload scope 0 80p
+Coff sense outac 0.15p
+Cpcb1 sense 0 4.81354p
+Cpcb2 noninv 0 0.91258p
+Cpcb3 fb 0 0.73250p
+Cpcb4 fb2 0 0.97496p
+Cpcb5 amp 0 1.23964p
+Cpcb6 amp2 0 1.44241p
+Cpcb7 isol 0 0.52135p
+Cpcb8 outac 0 1.12496p
+Cpcb9 scope 0 1.64825p
+.ends path
+
+.control
+ac dec 80 1 100meg
+set wr_singlescale
+wrdata runs/light.dat mag(v(out))
+quit
+.endc
+.end
